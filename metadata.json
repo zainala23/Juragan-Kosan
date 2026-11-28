@@ -1,0 +1,6 @@
+{
+  "name": "Komplek Kosan 3D Multiplayer",
+  "description": "Game web 3D multiplayer open world bergaya low-poly berlatar pemukiman kosan Indonesia dengan fitur proximity voice chat dan chat teks.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
